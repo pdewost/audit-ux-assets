@@ -213,7 +213,7 @@ reports/              ← inventory.html, inventory.pdf, audit-findings.json (gi
 diff.json             ← last diff result (gitignored)
 ```
 
-Only `baselines/` and `config/surfaces.yaml` are committed. Everything else regenerates from `regen.sh`.
+In your project, commit `baselines/` and `config/surfaces.yaml`. Everything else regenerates from `regen.sh`.
 
 ---
 
