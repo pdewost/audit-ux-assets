@@ -1,0 +1,48 @@
+checks:
+  - id: contrast-normal-aa
+    standard: "WCAG 2.2 §1.4.3"
+    description: "Normal text (< 18pt / < 14pt bold) contrast ratio ≥ 4.5:1"
+    level: AA
+    auto: partial
+
+  - id: contrast-large-aa
+    standard: "WCAG 2.2 §1.4.3"
+    description: "Large text (≥ 18pt or ≥ 14pt bold) contrast ratio ≥ 3:1"
+    level: AA
+    auto: partial
+
+  - id: focus-visible
+    standard: "WCAG 2.2 §2.4.7"
+    description: "Keyboard focus indicator must be clearly visible on every interactive element"
+    level: AA
+    auto: false
+
+  - id: headings-descriptive
+    standard: "WCAG 2.2 §2.4.6"
+    description: "Headings and labels describe the topic or purpose of the content"
+    level: AA
+    auto: false
+
+  - id: touch-target-min
+    standard: "WCAG 2.2 §2.5.8"
+    description: "Touch/click targets are at least 24×24 CSS pixels (AA) — preferably 44×44"
+    level: AA
+    auto: false
+
+  - id: error-text-identification
+    standard: "WCAG 2.2 §3.3.1"
+    description: "Input errors are identified in text, not color alone"
+    level: A
+    auto: false
+
+  - id: label-in-name
+    standard: "WCAG 2.2 §2.5.3"
+    description: "The accessible name of each interactive element contains its visible label text"
+    level: A
+    auto: false
+
+  - id: non-text-alt
+    standard: "WCAG 2.2 §1.1.1"
+    description: "Non-text content (images, icons) has a text alternative"
+    level: A
+    auto: false

@@ -1,0 +1,53 @@
+# surfaces.yaml.example — copy to config/surfaces.yaml and adapt to your project.
+#
+# base_url: root of your local dev server.
+# surfaces: list of screens to capture, each with a unique id, a URL path,
+#   a human label, and optionally the source files that trigger a diff for this surface.
+
+base_url: "http://localhost:3000"
+
+surfaces:
+  - id: home
+    path: /
+    label: Home / Landing page
+    change_triggers:
+      - src/pages/index.html
+      - src/styles/main.css
+
+  - id: login
+    path: /login
+    label: Login screen
+    change_triggers:
+      - src/auth/login.js
+      - src/pages/login.html
+
+  - id: signup
+    path: /signup
+    label: Sign-up / registration
+    change_triggers:
+      - src/auth/signup.js
+
+  - id: dashboard
+    path: /dashboard
+    label: Main dashboard (requires authentication)
+    change_triggers:
+      - src/pages/dashboard.js
+      - src/components/Dashboard.jsx
+
+  - id: settings
+    path: /settings
+    label: User settings
+    change_triggers:
+      - src/pages/settings.js
+
+  - id: profile
+    path: /profile
+    label: User profile
+    change_triggers:
+      - src/pages/profile.js
+
+  - id: error-404
+    path: /this-path-does-not-exist
+    label: 404 error page
+    change_triggers:
+      - src/pages/404.html

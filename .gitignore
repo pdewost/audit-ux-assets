@@ -1,0 +1,12 @@
+screenshots/
+ocr/
+inventory/
+reports/
+diff.json
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+.DS_Store

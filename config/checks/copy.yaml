@@ -1,0 +1,52 @@
+checks:
+  - id: vague-cta
+    severity: MEDIUM
+    description: >
+      CTA button or link uses a vague label that does not describe the outcome
+      (e.g. Submit, OK, Yes, No, Click here, More, Next without context, Done).
+    auto: true
+    pattern: "^(Submit|OK|Ok|Yes|No|Click here|Here|More|Next|Back|Cancel|Done|Continue|Proceed)$"
+    flags: ["case-insensitive"]
+
+  - id: jargon-leak
+    severity: HIGH
+    description: >
+      A technical term or code artifact is exposed on a user-facing surface without
+      any explanation (e.g. UUID, 404, null, undefined, NaN, HTTP, JSON, API key,
+      token, hash, endpoint, payload).
+    auto: true
+    examples:
+      - UUID
+      - "404"
+      - "null"
+      - "undefined"
+      - NaN
+      - HTTP
+      - JSON
+      - "API key"
+      - token
+      - hash
+      - endpoint
+      - payload
+
+  - id: missing-error-message
+    severity: HIGH
+    description: >
+      An error state is visible (red color, warning icon, ! badge) but there is no
+      descriptive text explaining what went wrong or how to fix it.
+    auto: false
+
+  - id: inconsistent-term
+    severity: MEDIUM
+    description: >
+      The same concept is referred to by two or more different names across surfaces
+      (e.g. "Account" on one screen and "Profile" on another for the same feature).
+      Detected by comparing the lexicon across views.
+    auto: false
+
+  - id: passive-voice-cta
+    severity: LOW
+    description: >
+      CTA copy uses passive voice or nominalization instead of an active verb
+      (e.g. "Password reset" instead of "Reset password").
+    auto: false
